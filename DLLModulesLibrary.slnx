@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DllConsoleApp/DllConsoleApp.csproj" />
+  <Project Path="DLLModulesLibrary/DLLModulesLibrary.csproj" />
+</Solution>
